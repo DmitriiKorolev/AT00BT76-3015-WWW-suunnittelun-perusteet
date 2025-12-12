@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3 palstan taitto flexilla</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      div {
+        border: 1px solid black;
+        box-sizing: border-box;
+        padding: 10px;
+      }
+      .container {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+      }
+      .main {
+        display: flex;
+        flex: 1 1 auto;
+      }
+      .sidebar-left,
+      .sidebar-right {
+        width: 25%;
+      }
+      .sidebar-left {
+        order: -1;
+      }
+      .mainContent {
+        width: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Header</h1>
+      </div>
+
+      <div class="main">
+        <div class="mainContent">
+          <h3>Maincontent</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet
+            dolores blanditiis, ab eligendi ducimus recusandae! Rerum ullam
+            aperiam molestiae praesentium similique deserunt reprehenderit
+            fugiat dicta nesciunt, iusto unde perspiciatis odio animi delectus
+            assumenda suscipit vero quis at voluptatibus in modi quasi
+            aspernatur exercitationem blanditiis? Ut distinctio at velit eos
+            blanditiis rem numquam voluptate cupiditate, hic, impedit quos
+            repellendus error nobis! Quas excepturi velit reprehenderit numquam
+            eveniet dignissimos hic quia porro, repudiandae repellendus quam
+            fuga mollitia ab nisi unde ut accusamus explicabo impedit dolor, qui
+            et. Eos porro voluptatum cumque quam laboriosam deleniti qui ex vel
+            deserunt dicta ipsam voluptate autem, et nemo rerum officiis
+            voluptatibus atque. Assumenda repellat expedita sequi necessitatibus
+            ipsa neque, aperiam sunt eos dolorem! Repudiandae ex a adipisci
+            doloremque, voluptate ea quaerat modi iure asperiores consectetur,
+            qui animi odio unde distinctio neque est. Assumenda, voluptatum
+            inventore nostrum sit omnis, laborum a, maiores odio reprehenderit
+            corrupti unde? Itaque.
+          </p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat optio
+          delectus voluptatibus cum eveniet aliquid error nesciunt facilis?
+          Saepe modi illum dolore voluptatum totam corrupti expedita earum
+          laboriosam voluptate culpa.
+        </div>
+        <div class="sidebar-left">
+          <p>Sidebar left</p>
+        </div>
+        <div class="sidebar-right">
+          <p>Sidebar right</p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>Footer</p>
+      </div>
+    </div>
+  </body>
+</html>

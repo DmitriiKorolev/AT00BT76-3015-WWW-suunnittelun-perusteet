@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luento2.0</title>
+</head>
+
+<body>
+    <h1>Kuvat, taulukot ja lomakkeet</h1>
+
+    <!-- Tassa alla taulukkoihin liittyvia esimerkkia  -->
+
+    <table border="1" width="200" style="margin-bottom: 45px;">
+        <caption>Esimerkkitaulukko</caption>
+        <thead>
+            <tr>
+                <th colspan="6">1 2 3 4 5 6</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+                <td>10</td>
+                <td>11</td>
+                <td>12</td>
+            </tr>
+            <tr>
+                <td>13</td>
+                <td rowspan="2">14<br>20</td>
+                <td>15</td>
+                <td>16</td>
+                <td>17</td>
+                <td>18</td>
+            </tr>
+            <tr>
+                <td>19</td>
+                <td>21</td>
+                <td colspan="2" rowspan="2">&nbsp;22 &nbsp;&nbsp;&nbsp;&nbsp;23 <br>28 29</td>
+
+                <td>24</td>
+            </tr>
+            <tr>
+                <td>25</td>
+                <td>26</td>
+                <td>27</td>
+
+                <td>30</td>
+            </tr>
+            <tr>
+                <td>31</td>
+                <td>32</td>
+                <td>33</td>
+                <td>34</td>
+                <td>35</td>
+                <td>36</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Tassa alla lomakkeisiin (foarms) liittyvia esimerkkia  -->
+    <form action="index1.html" method="get">
+        <label for="enimi">Anna etunimesi:</label><br>
+        <input type="text" name="etunimi" id="enimi" required><br>
+        <label for="snimi">Anna sukunimesi:</label><br>
+        <input type="text" name="sukunimi" id="snimi" required placeholder="snimi"><br>
+        <label for="email">Anna sahkopostisi:</label><br>
+        <input type="email" name="sahkopostiosoite" id="email" required placeholder="email"><br>
+        <label for="pwd">Anna salasana:</label><br>
+        <input type="password" name="" id="pwd" required placeholder="salasana"><br>
+        <label for="saika">Anna syntymaaika:</label><br>
+        <input type="date" name="syntymaaika" id="saika" required placeholder="date"><br>
+        <p>Ruokailut:</p>
+        <input type="checkbox" name="aamu" id="aamu" value="aamupala">
+        <label for="aamu">aamupala</label><br>
+        <input type="checkbox" name="ilta" id="ilta" value="iltapala">
+        <label for="ilta">iltapala</label>
+        <p>Sukupuoli</p>
+        <input type="radio" name="spuoli" id="nainen">
+        <label for="nainen">Nainen</label>
+        <input type="radio" name="spuoli" id="mies">
+        <label for="mies">Mies</label>
+
+        <br> <br>
+        <input type="submit" value="Laheta">
+        <input type="submit" value="Tyhjenna"><br>
+        
+        <label for="area">Erityistoiveesi: </label><br>
+        <textarea name="toiveet" id="area" cols="30" rows="10"></textarea><br>
+        
+        <label for="valinta">Valitse näistä</label><br>
+        <select name="valinta" id="valinta" multiple>
+            <option value="valinta1">Valinta 1</option>
+            <option value="valinta2">Valinta 2</option>
+            <option value="valinta3">Valinta 3</option>
+            <option value="valinta4">Valinta 4</option>
+        </select>
+
+
+        <br><br>
+        <input type="submit" value="Lähetä">
+        <input type="reset" value="Tyhjennä">
+
+    </form>
+
+
+    <!-- Tassa alla kuvin liittyvia esimerkkia  -->
+    <p>
+        <img src="images/cat_small.jpg" alt="kuva kissasta"><br>
+        kuvateksti tahaan...
+    </p>
+    <p>
+        <a href="images/kitten.jpg" target="_blank">
+            <img src="images/kitten_small.jpg" alt="kuva kissasta">
+        </a>
+    </p>
+
+
+
+
+
+
+
+</body>
+
+</html>

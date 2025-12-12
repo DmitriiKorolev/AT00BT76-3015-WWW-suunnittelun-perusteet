@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kotitehtävä</title>
+  </head>
+
+  <body>
+    <form action="Homework.html" method="get">
+      <fieldset style="width: 200px; height: auto">
+        <legend>Ilmoittautumislomake</legend>
+        <table border="0" width="200" style="margin-bottom: 10px">
+          <thead>
+            <tr>
+              <td><label for="enimi">Etunimi:</label></td>
+              <td>
+                <input type="text" name="Etunimi" id="enimi" required />
+              </td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><label for="snimi">Sukunimi:</label></td>
+              <td><input type="text" name="Sukunimi" id="snimi" required /></td>
+            </tr>
+            <tr>
+              <td><label for="email">Sähköpostiosoite:</label></td>
+              <td>
+                <input
+                  type="email"
+                  name="Sähköpostiosoite"
+                  id="email"
+                  required
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="salasana">Salasana:</label></td>
+              <td>
+                <input type="password" name="salasana" id="salasana" required />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="saika">Syntymäaika:</label></td>
+              <td><input type="date" name="saika" id="saika" required /></td>
+            </tr>
+            <tr>
+              <td>Ruokailut:</td>
+              <td>
+                <input
+                  type="checkbox"
+                  name="ruok"
+                  id="aamupala"
+                  value="Aamupala"
+                />
+                <label for="aamupala">Aamupala</label><br />
+                <input type="checkbox" name="ruok" id="lounas" value="Lounas" />
+                <label for="lounas">Lounas</label><br />
+                <input
+                  type="checkbox"
+                  name="ruok"
+                  id="päivälinen"
+                  value="Päivälinen"
+                />
+                <label for="päivälinen">Päivälinen</label>
+              </td>
+            </tr>
+            <tr>
+              <td>Sukupuoli:</td>
+              <td>
+                <input type="radio" name="spuoli" id="nainen" value="Nainen" />
+                <label for="nainen">Nainen</label><br />
+                <input type="radio" name="spuoli" id="mies" value="Mies" />
+                <label for="mies">Mies</label><br />
+                <input type="radio" name="spuoli" id="t" value="biologia" />
+                <label for="t">Muu</label>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="area">Erityistoiveet:</label></td>
+              <td>
+                <textarea
+                  name="toiveet"
+                  id="area"
+                  cols="30"
+                  rows="10"
+                  placeholder="Kirjoittele tähän jotain"
+                ></textarea>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="valinta">Valintasi:</label></td>
+              <td>
+                <select
+                  name="valinta"
+                  id="valinta"
+                  multiple
+                  size="3"
+                  style="width: 80px"
+                >
+                  <option value="valinta1">Valinta 1</option>
+                  <option value="valinta2">Valinta 2</option>
+                  <option value="valinta3">Valinta 3</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>
+                <input type="submit" value="Lähetä" style="width: 80px" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
